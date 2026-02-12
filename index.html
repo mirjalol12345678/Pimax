@@ -1,0 +1,168 @@
+﻿<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pimax</title>
+    <meta name="description" content="Mirjalol Obidjonov - IT dasturchi va video maker portfoliosi.">
+    <meta name="keywords" content="IT, Dasturlash, Video Maker, Portfolio, Mirjalol Obidjonov">
+    <meta name="author" content="Mirjalol Obidjonov">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0c1327">
+    <meta property="og:title" content="Pimax">
+    <meta property="og:description" content="Mirjalol Obidjonovning portfolio sayti.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="profile.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Outfit:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Mirjalol Obidjonov",
+            "jobTitle": "IT Dasturchi va Video Maker",
+            "description": "Interaktiv veb saytlar va kreativ video loyihalar yaratuvchisi.",
+            "telephone": "+998508078113",
+            "sameAs": ["https://t.me/obidjonovww"]
+        }
+    </script>
+</head>
+<body>
+    <div id="loader">
+        <div class="loader-ring"></div>
+        <div class="loader-text">MIRJALOL</div>
+    </div>
+
+    <div id="progress"></div>
+    <div class="bg-grid"></div>
+    <div class="aurora aurora-1"></div>
+    <div class="aurora aurora-2"></div>
+    <canvas id="particles"></canvas>
+
+    <nav class="navbar liquid-bar">
+        <a href="#sec1" class="logo">Mirjalol</a>
+
+        <div class="nav-extras">
+            <div class="lang-switch" aria-label="Til tanlash">
+                <button type="button" class="lang-btn active" data-lang="uz">UZ</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+                <button type="button" class="lang-btn" data-lang="ru">RU</button>
+            </div>
+
+            <button class="burger" id="burger" type="button" data-i18n-aria="menuAria" aria-label="Menyu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+
+        <div class="nav-links" id="nav-links">
+            <a href="#sec1" class="nav-link active" data-i18n="navAbout">Men haqimda</a>
+            <a href="#sec2" class="nav-link" data-i18n="navSkills">Sohalar</a>
+            <a href="#sec3" class="nav-link" data-i18n="navProjects">Loyihalarim</a>
+            <a href="#sec4" class="nav-link" data-i18n="navContact">Bog'lanish</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="sec1" class="section hero">
+            <div class="hero-content reveal">
+                <h1 class="typing liquid-title" aria-live="polite"></h1>
+
+                <div class="hero-actions">
+                    <a href="#sec3" class="btn btn-primary" data-i18n="heroBtnProjects">Loyihalarni ko'rish</a>
+                    <a href="#sec4" class="btn btn-ghost" data-i18n="heroBtnContact">Bog'lanish</a>
+                </div>
+
+                <div class="quick-contact liquid-chip-wrap">
+                    <a href="https://t.me/obidjonovww" target="_blank" rel="noopener" data-i18n="heroTelegram">Telegram: @obidjonovww</a>
+                    <a href="tel:+998508078113">+998 50 807 81 13</a>
+                </div>
+            </div>
+
+            <div class="hero-photo-card reveal">
+                <div class="photo-glow"></div>
+                <img id="hero-photo" class="hero-photo" src="profile.jpg" alt="Mirjalol Obidjonov rasmi" loading="eager" decoding="async">
+                <div id="photo-fallback" class="photo-fallback" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section id="sec2" class="section">
+            <h2 class="section-title reveal" data-i18n="skillsTitle">Biladigan sohalarim</h2>
+            <div class="skills">
+                <article class="skill-card reveal">
+                    <h3 data-i18n="skillCodeTitle">IT dasturlash</h3>
+                    <p data-i18n="skillCodeDesc">Frontend, interaktiv UI, tezkor ishlash va zamonaviy web yechimlar yaratish.</p>
+                    <span class="chip" data-i18n="skillCodeChip">Web yechimlar</span>
+                </article>
+
+                <article class="skill-card reveal">
+                    <h3 data-i18n="skillVideoTitle">Video makerlik</h3>
+                    <p data-i18n="skillVideoDesc">Montaj, motion va storytelling orqali kontentga premium uslub berish.</p>
+                    <span class="chip" data-i18n="skillVideoChip">Motion dizayn</span>
+                </article>
+            </div>
+        </section>
+
+        <section id="sec3" class="section">
+            <h2 class="section-title reveal" data-i18n="projectsTitle">Loyihalarim</h2>
+            <div class="cards">
+                <article class="card reveal" data-title-key="projectShopTitle" data-desc-key="projectShopDesc">
+                    <h3 data-i18n="projectShopTitle">Onlayn do'kon</h3>
+                    <p data-i18n="projectShopTag">Savdo platformasi</p>
+                </article>
+
+                <article class="card reveal" data-title-key="projectGameTitle" data-desc-key="projectGameDesc">
+                    <h3 data-i18n="projectGameTitle">Avtomobil o'yini</h3>
+                    <p data-i18n="projectGameTag">Interaktiv o'yin interfeysi</p>
+                </article>
+
+                <article class="card reveal" data-title-key="projectTradeTitle" data-desc-key="projectTradeDesc">
+                    <h3 data-i18n="projectTradeTitle">Trading platforma</h3>
+                    <p data-i18n="projectTradeTag">Moliyaviy panel</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="sec4" class="section contact-section">
+            <h2 class="section-title reveal" data-i18n="contactTitle">Bog'lanish</h2>
+            <p class="contact-lead reveal" data-i18n="contactLead">Hamkorlik, buyurtma yoki savollar uchun to'g'ridan to'g'ri aloqaga chiqing.</p>
+
+            <div class="contact-grid">
+                <a class="contact-card reveal" href="https://t.me/obidjonovww" target="_blank" rel="noopener">
+                    <h3 data-i18n="contactTelegramTitle">Telegram orqali yozing</h3>
+                    <p>@obidjonovww</p>
+                    <span data-i18n="contactCardTelegramDesc">Tezkor javob uchun eng qulay kanal</span>
+                </a>
+
+                <a class="contact-card reveal" href="tel:+998508078113">
+                    <h3 data-i18n="contactPhoneTitle">Telefon orqali bog'laning</h3>
+                    <p>+998 50 807 81 13</p>
+                    <span data-i18n="contactCardPhoneDesc">Qo'ng'iroq uchun faol raqam</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal">
+        <div id="modal-content">
+            <button id="close-modal" type="button" data-i18n-aria="modalCloseAria" aria-label="Yopish">&times;</button>
+            <h2 id="modal-title"></h2>
+            <p id="modal-desc"></p>
+        </div>
+    </div>
+
+    <footer>
+        <p data-i18n="footerText">Mirjalol Obidjonov (c) 2026. Barcha huquqlar himoyalangan.</p>
+        <div class="social">
+            <a href="https://t.me/obidjonovww" target="_blank" rel="noopener" data-i18n="footerTelegram">Telegram</a>
+            <a href="tel:+998508078113" data-i18n="footerCall">Qo'ng'iroq qilish</a>
+        </div>
+        <button id="back-to-top" type="button" data-i18n-aria="backTopAria" aria-label="Tepaga qaytish">&#8593;</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
